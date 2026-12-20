@@ -65,6 +65,12 @@
 
 `红队提示词` `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
+## 相关导航
+
+- [awesome-web-pentest-tools](https://github.com/amurah11315/awesome-web-pentest-tools) — Web 渗透测试开源工具导航
+- [awesome-ai-redteam-prompts](https://github.com/amurah11315/awesome-ai-redteam-prompts) — AI 红队提示词与评测资源导航
+- [个人主页](https://github.com/amurah11315) · [导航站](https://amurah11315.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
