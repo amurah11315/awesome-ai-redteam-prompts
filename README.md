@@ -1,40 +1,49 @@
-# Awesome 开源大模型导航 (Open LLM Models)
+# Awesome 开源大模型导航（国内向）
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-整理公开可用的开源大模型与官方代码仓库的中文导航，覆盖国产与海外主流模型系列。
+面向国内开发者的国产与海外开源大模型导航，覆盖主流模型系列与官方仓库。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），按量计费，**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连的 AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
 
-## 开源模型
+## 国产大模型
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| DeepSeek | DeepSeek 系列模型代码 | [github.com/deepseek-ai/DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) |
-| Qwen | 通义千问 Qwen 系列 | [github.com/QwenLM/Qwen3](https://github.com/QwenLM/Qwen3) |
-| Llama | Meta Llama 模型 | [github.com/meta-llama/llama-models](https://github.com/meta-llama/llama-models) |
-| Kimi | Moonshot Kimi 系列 | [github.com/MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) |
-| GLM | 智谱 GLM 系列 | [github.com/THUDM/GLM-4](https://github.com/THUDM/GLM-4) |
+| DeepSeek | 深度求索开源模型 | [github.com/deepseek-ai/DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) |
+| 通义千问 Qwen | 阿里开源模型系列 | [github.com/QwenLM/Qwen3](https://github.com/QwenLM/Qwen3) |
+| 智谱 GLM | 智谱开源模型系列 | [github.com/THUDM/GLM-4](https://github.com/THUDM/GLM-4) |
+| Kimi | 月之暗面 Kimi 系列 | [github.com/MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) |
 | MiniMax | MiniMax 开源模型 | [github.com/MiniMax-AI/MiniMax-M1](https://github.com/MiniMax-AI/MiniMax-M1) |
+| 腾讯混元 Hunyuan | 腾讯开源大模型 | [github.com/Tencent-Hunyuan/Hunyuan-A13B](https://github.com/Tencent-Hunyuan/Hunyuan-A13B) |
 | MiniCPM | 面壁智能端侧模型 | [github.com/OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM) |
+| InternLM | 上海 AI Lab 书生大模型 | [github.com/InternLM/InternLM](https://github.com/InternLM/InternLM) |
+| Yi | 零一万物开源模型 | [github.com/01-ai/Yi](https://github.com/01-ai/Yi) |
+| ERNIE | 百度文心 ERNIE 开源 | [github.com/PaddlePaddle/ERNIE](https://github.com/PaddlePaddle/ERNIE) |
+
+## 海外开源模型
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| Llama | Meta Llama 模型 | [github.com/meta-llama/llama-models](https://github.com/meta-llama/llama-models) |
 | Gemma | Google 开源模型 | [github.com/google-deepmind/gemma](https://github.com/google-deepmind/gemma) |
 | Mistral | Mistral 推理库 | [github.com/mistralai/mistral-inference](https://github.com/mistralai/mistral-inference) |
 
-## 排行榜与评测
+## 排行榜
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| Open LLM Leaderboard | 开源模型排行榜 | [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) |
 | LMSYS Chatbot Arena | 大模型竞技场 | [lmarena.ai](https://lmarena.ai) |
+| Open LLM Leaderboard | 开源模型排行榜 | [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) |
 
 ## 热门关键词
 
-`开源大模型` `DeepSeek` `Qwen` `通义千问` `Llama` `GLM` `Kimi` `MiniMax` `开源模型下载` `LLM 排行榜`
+`开源大模型` `国产大模型` `DeepSeek` `通义千问` `Qwen` `智谱 GLM` `Kimi` `MiniMax` `腾讯混元` `文心一言` `模型下载`
 
-## 接入 Tuomi Token
+## 国内用户接入 Tuomi Token
 
 ```bash
 # OpenAI 兼容
